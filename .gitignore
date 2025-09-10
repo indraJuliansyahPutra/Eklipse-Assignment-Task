@@ -1,0 +1,11 @@
+# Ignore environment files
+.env
+
+# Ignore zip files
+*.zip
+
+# Ignore SQLite DB kalau tidak mau diikutkan
+*.db
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
